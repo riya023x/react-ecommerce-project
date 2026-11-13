@@ -1,0 +1,22 @@
+
+.para {
+  font-size: 20px;
+}
+
+.input-box {
+  padding: 5px;
+  margin: 5px;
+  border-radius: 5px;
+  border-width: 1px;
+}
+
+.login,
+.sign-up {
+  margin: 10px;
+  margin-right: 2px;
+  background-color: rgb(0, 123, 255);
+  border-radius: 5px;
+  padding: 10px;
+  color: white;
+  border: none;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 1</title>
+</head>
+<body>
+  <div class="js-container"></div>
+
+  <script src="https://unpkg.com/supersimpledev/dayjs.js"></script>
+  <script src="https://unpkg.com/supersimpledev/react.js"></script>
+  <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+  <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+  <script type="text/babel">
+    const button = <button>Good job!</button>;
+    const para = <p>My name is Riya</p>;
+
+    const div = (
+      <div>
+        <p>Cotton socks</p>
+        <p>Price: $10</p>
+        <button>Add to Cart</button>  
+      </div>
+    );
+
+    const productCost = 10 + 2 * 8;
+    console.log(productCost);
+    <p>{productCost}</p>;
+    const cost = <p>Product cost: ${productCost}</p>;
+
+    const shippingCost = 5;
+    const totalCost = productCost + shippingCost;
+
+    const div1 = (
+      <div>
+        <p>Product cost: ${productCost}</p>
+        <p>Shipping cost: ${shippingCost}</p>
+        <p>Total cost: ${totalCost}</p>
+        <button>Place your order</button>
+      </div>
+    );  
+
+    console.log(dayjs().format('MMMM D'));
+    const day = dayjs().format('MMMM D');
+    const div2 = (
+      <p>Today is {day}</p>
+    );
+
+    const container = document.querySelector('.js-container');
+    const root = ReactDOM.createRoot(container);
+    setInterval(() => {
+      const time = dayjs().format('HH:mm:ss');
+      const div3 = (
+        <p>Current time: {time}</p>
+      );
+      root.render(div3);
+    }, 1000);
+  </script>
+</body>
+</html>
