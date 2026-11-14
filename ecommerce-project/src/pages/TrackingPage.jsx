@@ -4,6 +4,7 @@ import './TrackingPage.css';
 export function TrackingPage() {
   return (
     <>
+      <link rel="icon" href="tracking-favicon.png" />
       <div className="header">
         <div className="left-section">
           <a href="/" className="header-link">
