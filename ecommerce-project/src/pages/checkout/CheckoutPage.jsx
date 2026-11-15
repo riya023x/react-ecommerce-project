@@ -33,7 +33,7 @@ export function CheckoutPage({ cart }) {
             {deliveryOptions.length > 0 && cart.map((cartItem) => {
               const selectedDeliveryOption = deliveryOptions
                 .find((deliveryOption) => {
-                  return deliveryOption.id = cartItem.deliveryOptionId;
+                  return deliveryOption.id === cartItem.deliveryOptionId;
                 });
 
               return (
@@ -84,7 +84,7 @@ export function CheckoutPage({ cart }) {
                           <div key={deliveryOption.id}className="delivery-option">
                             <input
                               type="radio"
-                              Checked={deliveryOption.id === cartItem.deliveryOptionId}
+                              checked={deliveryOption.id === cartItem.deliveryOptionId}
                               className="delivery-option-input"
                               name={`delivery-option-${cartItem.productId}`}
                             />
