@@ -1,7 +1,8 @@
 import dayjs from "dayjs";
 import buyAgainIcon from '../../assets/images/icons/buy-again.png';
+import { Fragment } from "react";
 
-export function OrderDetailsGrid(order) {
+export function OrderDetailsGrid({ order }) {
   return(
     <div className="order-details-grid">
                   {order.products.map((orderProduct) => {
