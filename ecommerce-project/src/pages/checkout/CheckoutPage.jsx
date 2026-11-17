@@ -42,7 +42,7 @@ export function CheckoutPage({ cart, loadCart }) {
           {/* ORDER SUMMARY END */}
 
           {/* PAYMENT SUMMARY START */}
-          <PaymentSummary paymentSummary={paymentSummary}/>
+          <PaymentSummary paymentSummary={paymentSummary} loadCart={loadCart}/>
 
           {/* PAYMENT SUMMARY END */}
 
