@@ -3,7 +3,7 @@ import axios from 'axios';
 import dayjs from 'dayjs';
 import { Link } from 'react-router';
 import { useParams } from 'react-router';
-import '../components/header.css';
+import '../components/Header.css';
 import './TrackingPage.css';
 import { Header } from '../components/Header';
 
