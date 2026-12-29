@@ -1,6 +1,6 @@
 import { NavLink, useNavigate, useSearchParams } from 'react-router';
 import { useState } from 'react';
-import './header.css';
+import './Header.css';
 import logo from '../assets/images/logo-white.png';
 import mobileLogoWhite from '../assets/images/mobile-logo-white.png';
 import searchIcon from '../assets/images/icons/search-icon.png';
